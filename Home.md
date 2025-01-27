@@ -86,6 +86,8 @@ The results obtained for step 1.1 of this lab are shown in the table below.
 
 # Discussion
 Answer every the lab questions in this section. You should do it within a written paragraph like the next one.
+1. 
+Resistor #1: 47 x 100K 
 
 We were able to measure all the resistors and found out that only R5's value was not whithin the tolerance as shown in table X
 
