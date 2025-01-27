@@ -68,28 +68,55 @@ void recvWithEndMarker() {
 # Test Results
 The results obtained for step 1.1 of this lab are shown in the table below.
 
-**Resistor Values Table**
+**Table 1: Resistor Values Table**
 |Expected Value (&Omega;)|Measured Value (&Omega;)|Within Tolerance|
 |----------|----------|----------|
-|100K|99.89K|Yes|
-|21|45|No|
-   
+|4.7M|4.69M|Yes|
+|15|15.1|Yes|
+|180|180.3|Yes|
+|8200|8220|Yes|
+  
 2. The results obtained for step 1.2 of this lab are shown in the table below.
 
-**Capacitor Values Table**
+**Table 2: Capacitor Values Table**
 |Expected Value (&mu;F)|Measured Value (&mu;F)|Within Tolerance|
 |----------|----------|----------|
-|1|1.05|Yes|
-|0.0002|0.032|No|
+|470|400|Yes|
+|1|1.08|Yes|
+|0.000022|0.00039|No|
+|0.001|0.00145|Yes|
 
 3. The code we wrote had several bugs but with some help we made it work. The values displayed for the sensor measurement were XX.XX for a physical distance of XX.XX
 
 # Discussion
 Answer every the lab questions in this section. You should do it within a written paragraph like the next one.
-1. 
-Resistor #1: 47 x 100K 
+1. When measuring the four given resistors, we found that all four were within tolerance. 
+Resistor #1: Yellow, purple, green, gold
+Expected Resistance: 4.7MΩ ±5% 
+Actual Resistance:4.69 MΩ 
+Maximum: 4.935MΩ
+Minimum: 4.465MΩ
 
-We were able to measure all the resistors and found out that only R5's value was not whithin the tolerance as shown in table X
+Resistor #2: Brown, green, black, gold
+Expected resistance: 15Ω ±5%
+Actual resistance: 15.1Ω 
+Maximum: 15.75Ω
+Minimum: 14.25Ω
+
+Resistor #3: 
+Brown, grey, brown, gold
+Expected resistance: 180Ω ±5% 
+Actual resistance:180.3Ω 
+Maximum: 189Ω
+Minimum: 171Ω
+
+Resistor #4:Grey, red, red, gold
+Expected resistance:8200Ω ±5% 
+Actual resistance:8220Ω
+Maximum: 8610Ω
+Minimum: 7790Ω
+
+We were able to measure all the resistors and found out that all of the resistance values were within the tolerance as shown in Table 1. As shown in the image below,
 
 Did you make any design decisions that had an impact on the results? How did they impact the results? What do the results mean?
 
