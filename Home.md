@@ -1,10 +1,10 @@
 # Laboratory Report for Lab 1 of BAE305 Spring 2024
-# Lab 1 – Well-Equipped
+# Lab 1 – Well-Equipped: Knowing Your Instruments
 * By: Makenna Hull and Leah Moylan
 
 # Summary
 Lab goal; summary of work performed; summary of outcome
-The goal of this lab is to learn ... and ... . We measured ..., ..., using ..., ..., and .... Finally, we created a repository in github to store the lab reports. This report is stored in this repository as a wiki.
+The goal of this lab is to learn about the common instruments that will be used in this lab. and ... . We measured ..., ..., using ..., ..., and .... Finally, we created a repository in github to store the lab reports. This report is stored in this repository as a wiki.
 
 # Materials
 List materials used in the lab (not the testing equipment, but that used to build the lab project)
