@@ -1,6 +1,7 @@
 # Laboratory Report for Lab 1 of BAE305 Spring 2024
 # Lab 1 – Well-Equipped: Knowing Your Instruments
 * By: Makenna Hull and Leah Moylan
+* Date Submitted: 
 
 # Summary
 Lab goal; summary of work performed; summary of outcome
