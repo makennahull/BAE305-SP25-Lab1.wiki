@@ -33,6 +33,13 @@ You must include Schematics, Engineering Drawings, and Programming if appropriat
 - We connected the positive and common leads and recorded their resistance. 
 - We subtracted this resistance from our actual resistance values.
 - We noted if the new actual resistances still fell within tolerance.
+4. We recorded the actual capacitance of the four capacitors using the Fluke DMM.
+- We set the Fluke DMM to capacitance.
+- We placed one lead on either side of the capacitor.
+- We recorded the measured capacitance.
+5. We recorded the expected capacitance of the four capacitors.
+- We read capacitance values using the numbers on the capacitors and the provided capacitance chart.
+6. 
 
 
 # Test Equipment
