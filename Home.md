@@ -14,12 +14,6 @@ The goal of this lab is to learn about the common instruments that will be used 
 Provide basic summary of steps performed in lab (**Do not copy and paste from lab assignment.**) The important part here is to provide detail that you had to develop in the lab which will be more important in later labs.
 You must include Schematics, Engineering Drawings, and Programming if appropriate in this section.
 
-1. What *YOU* did. How *YOU* did it.
-2. We solder the resistors to a solder bread board.
-- We set the temperature of the soldering iron to 700 &deg;C.
-- We tinned the soldering iron.
-- We made contact of the soldering iron, the component to be soldered, and some solder. Below is a picture.
-
 1. We used the Fluke DMM to measure the actual resistance of the four resistors.
 - We set the DMM to resistance.
 - We placed one lead on each side of the resistor.
