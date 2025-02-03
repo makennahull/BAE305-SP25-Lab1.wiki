@@ -4,12 +4,11 @@
 * Date Submitted: February 3rd, 2025
 
 # Summary
-Lab goal; summary of work performed; summary of outcome
-The goal of this lab is to learn about the common instruments that will be used in this class. In this lab, we became familiar with the oscilloscope, multimeter, function generator, and a direct current power supply. We were also introduced to Github and learned how to operate this online control system. Finally, we created a repository in github to store the lab reports. This report is stored in this repository as a wiki.
+The goal of this lab is to learn about the common instruments that will be used in this class. In this lab, we became familiar with the oscilloscope, multimeter, function generator, and a direct current power supply. We were also introduced to Github and learned how to operate this online control system. Finally, we created a repository in Github to store the lab reports. This report is stored in this repository as a wiki.
 
 # Materials
-*4 Resistors 
-*4 Capacitors
+4 Resistors 
+4 Capacitors
 
 # Assembly Procedures
 Provide basic summary of steps performed in lab (**Do not copy and paste from lab assignment.**) The important part here is to provide detail that you had to develop in the lab which will be more important in later labs.
@@ -21,12 +20,19 @@ You must include Schematics, Engineering Drawings, and Programming if appropriat
 - We tinned the soldering iron.
 - We made contact of the soldering iron, the component to be soldered, and some solder. Below is a picture.
 
-![A test image](https://github.com/cjarro-uky/BAE305-SP24-Lab1/blob/main/20240110_100436.jpg)
-
-
-<p align="center">
-  <img src=https://github.com/cjarro-uky/BAE305-SP24-Lab1/blob/main/20240110_100436.jpg width=50%>
-</p>
+1. We used the Fluke DMM to measure the actual resistance of the four resistors.
+- We set the DMM to resistance.
+- We placed one lead on each side of the resistor.
+- We recorded the measured resistance.
+2. We recorded the expected resistance of the four resistors using a resistance color chart.
+- We recorded the color code.
+- We recorded the expected resistance.
+- We calculated and recorded the maximum and minimum values to be within the tolerance.
+- We noted any actual resistances that did not fall within tolerance.
+3. We measured the resistance of the cables of the Fluke DMM.
+- We connected the positive and common leads and recorded their resistance. 
+- We subtracted this resistance from our actual resistance values.
+- We noted if the new actual resistances still fell within tolerance.
 
 
 # Test Equipment
