@@ -11,8 +11,7 @@ The goal of this lab is to learn about the common instruments that will be used 
 4 Capacitors
 
 # Assembly Procedures
-Provide basic summary of steps performed in lab (**Do not copy and paste from lab assignment.**) The important part here is to provide detail that you had to develop in the lab which will be more important in later labs.
-You must include Schematics, Engineering Drawings, and Programming if appropriate in this section.
+For lab one, we followed the following procedures: 
 
 1. We used the Fluke DMM to measure the actual resistance of the four resistors.
 - We set the DMM to resistance.
@@ -101,8 +100,10 @@ Minimum: 7790Ω
 We were able to measure all the resistors and found out that all of the resistance values were within the tolerance as shown in Table 1. The image below shows the resistors we measured. 
 ADD IMAGE HERE
 
-Did you make any design decisions that had an impact on the results? How did they impact the results? What do the results mean?
+When measuring the capacitors, we found that all but capacitor #3 were within tolerance as shown in Table 2. The image below shows the capacitors we measured. 
+ADD IMAGE HERE 
 
+Did you make any design decisions that had an impact on the results? How did they impact the results? What do the results mean?
 Think about the lab exercises and make any interesting observation or analysis in this section too. Show that you learned something in this lab. 
 
 # Conclusion
