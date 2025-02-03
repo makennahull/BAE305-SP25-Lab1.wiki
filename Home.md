@@ -1,4 +1,4 @@
-# Laboratory Report for Lab 1 of BAE305 Spring 2024
+# Laboratory Report for Lab 1 of BAE305 Spring 2025
 # Lab 1 – Well-Equipped: Knowing Your Instruments
 * By: Makenna Hull and Leah Moylan
 * Date Submitted: February 3rd, 2025
