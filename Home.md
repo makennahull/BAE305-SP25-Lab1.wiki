@@ -85,7 +85,10 @@ Additional details for executing the assembly procedures are shown below. Number
      horizontal, and adjusted the cursor positions to be at the left and right one one 
      period of the wave. We recorded the displayed frequency value.
 - Measurement features:
-     - 
+     - We pressed the measure button and used the knob to select frequency and 
+    amplitude.
+     - We returned to the main screen and recorded the displayed frequency and amplitude 
+     values.
 - Fluke DMM
      - 
      - 
