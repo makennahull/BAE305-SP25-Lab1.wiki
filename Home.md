@@ -58,6 +58,28 @@ For lab one, we followed the following procedures:
 5. Computer
 
 # Test Procedures
+# Test Procedures
+Additional details for executing the assembly procedures are shown below. Numbering corresponds to the assembly procedures.
+
+6. We measured various voltages on the DC power supply (DCPS).
+- We plugged the red lead into the "main output" spot.
+- We started with the black lead plugged into the far left spot, then changed its position corresponding to the output voltage we were testing (3.3/5.0V and 12.0V)
+- We changed the voltage using the voltage knob.
+- We clipped the leads on the DCPS to the leads on the Fluke DMM.
+
+7. We set up the Function Generator (FG) and the Oscilloscope (Oscope) and measured amplitude and frequency 4 different ways.
+- We placed a 10kOhm resistor in a breadboard.
+- We clipped the leads of the FG to either side of the resistor.
+- We connected the Oscope to the resistor by clipping the clamp to one side and connecting the hook to the other side of the resistor.
+- Counting Squares: 
+     - We brought the 
+- Oscope cursors:
+     - 
+- Measurement features:
+     - 
+- Fluke DMM
+     - 
+
 
 
 
