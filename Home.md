@@ -9,6 +9,7 @@ The goal of this lab is to learn about the common instruments that will be used 
 # Materials
 4 Resistors 
 4 Capacitors
+10 kOhm resistor
 
 # Assembly Procedures
 For lab one, we followed the following procedures: 
@@ -56,7 +57,6 @@ For lab one, we followed the following procedures:
 3. Function Generator
 4. Power Supply
 5. Computer
-6. 10kOhm resistor
 
 # Test Procedures
 Additional details for executing the assembly procedures are shown below. Numbering corresponds to the assembly procedures.
