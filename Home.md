@@ -78,10 +78,16 @@ Additional details for executing the assembly procedures are shown below. Number
      - We found the frequency by starting at one peak and counting squares to the right 
      until another peak was reached.
 - Oscope cursors:
-     - 
+     - To measure amplitude, we pressed the cursor button, made sure it was set to 
+     vertical, and adjusted the cursor positions to be at the bottom and top of the 
+     waveform. We recorded the displayed amplitude value.
+     - To measure frequency, we pressed the cursor button, made sure it was set to 
+     horizontal, and adjusted the cursor positions to be at the left and right one one 
+     period of the wave. We recorded the displayed frequency value.
 - Measurement features:
      - 
 - Fluke DMM
+     - 
      - 
 
 
