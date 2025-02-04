@@ -4,7 +4,7 @@
 * Date Submitted: February 3rd, 2025
 
 # Summary
-The goal of this lab is to learn about the common instruments that will be used in this class. In this lab, we became familiar with the oscilloscope, multimeter, function generator, and a direct current power supply. We were also introduced to Github and learned how to operate this online control system. Finally, we created a repository in Github to store the lab reports. This report is stored in this repository as a wiki.
+The goal of this lab is to learn about the common instruments that will be used in this class. In this lab, we became familiar with the oscilloscope, multimeter, function generator, and a direct current power supply. We were also introduced to Github and learned how to operate this online control system. Finally, we created a repository in Github to store the lab reports. This report is stored in this repository as a wiki. We found that almost all resistors and capacitors fell within their tolerances, and that the instruments provided results that made sense and agreed with our expected values. 
 
 # Materials
 4 Resistors 
@@ -69,24 +69,23 @@ The results obtained for step 1.1 of this lab are shown in the table below.
 |0.000022|0.00039|No|
 |0.001|0.00145|Yes|
 
+3. The results obtained for step 3A of this lab are shown in the table below.
+**Table 3: Capacitor Values Table**
+
 # Discussion
 
-1. When measuring the four given resistors, we found that all four were within tolerance. 
-Resistor #1: Yellow, purple, green, gold
-Expected Resistance: 4.7MΩ ±5% 
+
+#1
 Actual Resistance:4.69 MΩ 
 Maximum: 4.935MΩ
 Minimum: 4.465MΩ
 
-Resistor #2: Brown, green, black, gold
-Expected resistance: 15Ω ±5%
+ #2: 
 Actual resistance: 15.1Ω 
 Maximum: 15.75Ω
 Minimum: 14.25Ω
 
 Resistor #3: 
-Brown, grey, brown, gold
-Expected resistance: 180Ω ±5% 
 Actual resistance:180.3Ω 
 Maximum: 189Ω
 Minimum: 171Ω
@@ -97,11 +96,13 @@ Actual resistance:8220Ω
 Maximum: 8610Ω
 Minimum: 7790Ω
 
-We were able to measure all the resistors and found out that all of the resistance values were within the tolerance as shown in Table 1. The image below shows the resistors we measured. 
+We were able to measure all four of the given resistors and found out that all of the resistance values were within tolerance as shown in Table 1. The image below shows the resistors we measured. 
 ADD IMAGE HERE
 
-When measuring the capacitors, we found that all but capacitor #3 were within tolerance as shown in Table 2. The image below shows the capacitors we measured. 
+When measuring the capacitors, we found that all but capacitor #3 were within tolerance as shown in Table 2. When you compare the "Expected Value" with the "Measured Value" in table 2, you can see that the values read via the fluke DMM agree with the expected value that was found using the capacitance chart. The image below shows the capacitors we measured. 
 ADD IMAGE HERE 
+Not all capacitors are polarized. However, the polarity greatly affects the measurement you take for the electrolytic capacitor. It must be ensured that the orientation of the capacitor is accurate. If the terminals are not in their proper place, the capacitor will not work properly. 
+
 
 Did you make any design decisions that had an impact on the results? How did they impact the results? What do the results mean?
 Think about the lab exercises and make any interesting observation or analysis in this section too. Show that you learned something in this lab. 
