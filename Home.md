@@ -83,10 +83,17 @@ The results obtained for step 1.1 of this lab are shown in the table below.
 |0.001|0.00145|Yes|
 
 3. The results obtained for step 3A of this lab are shown in the table below.
-**Table 3: Capacitor Values Table**
+
+**Table 3: Voltages from Power Supply Table** 
+|Expected Value (V)| Measured Value (V)|
+|----------|----------| 
+|1.5| 1.48|
+|7.0| 7.02| 
+|12.0| 11.9| 
+|3.3| 3.43| 
+|5.0| 5.23|
 
 # Discussion
-
 
 #1
 Actual Resistance:4.69 MΩ 
@@ -114,6 +121,7 @@ ADD IMAGE HERE
 
 When measuring the capacitors, we found that all but capacitor #3 were within tolerance as shown in Table 2. When you compare the "Expected Value" with the "Measured Value" in table 2, you can see that the values read via the fluke DMM agree with the expected value that was found using the capacitance chart. The image below shows the capacitors we measured. 
 ADD IMAGE HERE 
+
 Not all capacitors are polarized. However, the polarity greatly affects the measurement you take for the electrolytic capacitor. It must be ensured that the orientation of the capacitor is accurate. If the terminals are not in their proper place, the capacitor will not work properly. 
 
 
@@ -121,6 +129,6 @@ Did you make any design decisions that had an impact on the results? How did the
 Think about the lab exercises and make any interesting observation or analysis in this section too. Show that you learned something in this lab. 
 
 # Conclusion
-Summarize what your aim was, what you did and what were the most important results. If you have any ideas or feedback about the lab you can propose them here (no complaints).
+Summarize what your aim was, what you did and what were the most important results. If you have any ideas or feedback about the lab you can propose them here 
 
 In summary, we measured the resistance using the DMM we found that all of the resistors fell within the tolerance. We measured the capacitance using the DMM and found that all but one of the capacitors fell within tolerance. The error was acceptable/ too large. I think the resistance and capacitance measurements were long and repetitive, a better use of this time would have been to use the mathematical options of the oscilloscope.
