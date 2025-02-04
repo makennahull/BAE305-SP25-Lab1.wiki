@@ -115,41 +115,31 @@ The results obtained for step 1.1 of this lab are shown in the table below.
 |3.3| 3.43| 
 |5.0| 5.23|
 
+**Table 4: Amplitudes and Frequencies of 2kHz Sine Wave** 
+|Method|Amplitude (V)|Frquency (ms)|
+|----------|----------|----------|  
+|"Counting squares"|10|50|
+|Moveable cursors on oscilloscope|10|48.4|
+|Measurement features on oscilloscope|9.6|48.35|
+|Fluke DMM|||
+
 # Discussion
-
-#1
-Actual Resistance:4.69 MΩ 
-Maximum: 4.935MΩ
-Minimum: 4.465MΩ
-
- #2: 
-Actual resistance: 15.1Ω 
-Maximum: 15.75Ω
-Minimum: 14.25Ω
-
-Resistor #3: 
-Actual resistance:180.3Ω 
-Maximum: 189Ω
-Minimum: 171Ω
-
-Resistor #4:Grey, red, red, gold
-Expected resistance:8200Ω ±5% 
-Actual resistance:8220Ω
-Maximum: 8610Ω
-Minimum: 7790Ω
 
 We were able to measure all four of the given resistors and found out that all of the resistance values were within tolerance as shown in Table 1. The image below shows the resistors we measured. 
 ADD IMAGE HERE
 
-When measuring the capacitors, we found that all but capacitor #3 were within tolerance as shown in Table 2. When you compare the "Expected Value" with the "Measured Value" in table 2, you can see that the values read via the fluke DMM agree with the expected value that was found using the capacitance chart. The image below shows the capacitors we measured. 
+When measuring the capacitors, we found that all but capacitor #3 were within tolerance as shown in Table 2. When you compare the "Expected Value" with the "Measured Value" in Table 2, you can see that the values read via the fluke DMM agree with the expected value that was found using the capacitance chart. The image below shows the capacitors we measured. 
 ADD IMAGE HERE 
 
 Not all capacitors are polarized. However, the polarity greatly affects the measurement you take for the electrolytic capacitor. It must be ensured that the orientation of the capacitor is accurate. If the terminals are not in their proper place, the capacitor will not work properly. 
 
 When measuring the voltage in the power supply using the DMM, the measured voltages are nearly identical to the expected voltages, as seen above in Table 3. This is because the DMM has a high internal resistance. This high resistance allows for an accurate reading of the voltage from the power supply, as it draws a minimal current when measuring the voltage.
 
-Did you make any design decisions that had an impact on the results? How did they impact the results? What do the results mean?
-Think about the lab exercises and make any interesting observation or analysis in this section too. Show that you learned something in this lab. 
+During this lab, we used four methods to measure the amplitude and frequency of a 2kHz sine wave of maximum amplitude, as reported in Table 4 above. The instruments measured the amplitude and frequency with minimal discrepancies. These differences are due to the fact that some methods have a higher level of accuracy than others. For example, counting squares will be less accurate than using the measurement feature of the oscilloscope. 
+
+
+Did you make any design decisions that had an impact on the results? How did they impact the results? What do the results mean? Think about the lab exercises and make any interesting observation or analysis in this section too. Show that you learned something in this lab. (LEAH IF YOU WANNA ANSWER THIS ?/think we need it that would be swag)
+
 
 # Conclusion
 Summarize what your aim was, what you did and what were the most important results. If you have any ideas or feedback about the lab you can propose them here 
