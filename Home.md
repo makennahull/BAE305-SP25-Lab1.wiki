@@ -147,7 +147,7 @@ The results obtained for step 1.1 of this lab are shown in the table below.
 # Discussion
 
 We were able to measure all four of the given resistors and found out that all of the resistance values were within tolerance as shown in Table 1. The image below shows the resistors we measured. 
-ADD IMAGE HERE
+!(https://github.com/makennahull/BAE305-SP25-Lab1/blob/main/IMG_7220.jpg)
 
 When measuring the capacitors, we found that all but capacitor #3 were within tolerance as shown in Table 2. When you compare the "Expected Value" with the "Measured Value" in Table 2, you can see that the values read via the fluke DMM agree with the expected value that was found using the capacitance chart. The image below shows the capacitors we measured. 
 ADD IMAGE HERE 
