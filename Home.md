@@ -32,8 +32,23 @@ For lab one, we followed the following procedures:
 - We recorded the measured capacitance.
 5. We recorded the expected capacitance of the four capacitors.
 - We read capacitance values using the numbers on the capacitors and the provided capacitance chart.
-6. 
-
+6. We measured various voltages on the DC power supply (DCPS).
+- We plugged in and turned on the DCPS.
+- We set the main output current to the minimum
+- We connected the DMM to the cables on the DCPS and measured voltage for 1.5V, 7.0V, and 12.0V on the DCPS.
+- We plugged the cord on the DCPS into the 3.3/5.0V spot and measured the voltage for each by flipping the switch on the back of the DCPS. 
+- We plugged the cord on the DCPS into the 12.0V spot and measured the voltage.
+7. We set up the Function Generator (FG) and the Oscilloscope (Oscope) and measured amplitude and frequency 4 different ways.
+- We connected the leads of the FG to a 10kOhm resistor.
+- We set the FG to a 2kHz sine wave and set the amplitude to the maximum.
+- We connected the Oscope to the resistor and observed the signal.
+- We determined frequency and amplitude through the following four methods: counting squares on the Oscope screen, using the cursors on the Oscope, using the measurement features on the Oscope, and using the Fluke DMM.
+- We changed the frequency and amplitude of the FG and observed changes in the Oscope and DMM.
+8. We created our lab report on GitHub.
+- We created GitHub accounts.
+- We created a repository named: "BAE305-SP25-Lab1"
+- We initialized the repository with a "README"
+- We created our report in the Wiki tab.
 
 # Test Equipment
 1. Fluke 87 V DMM
@@ -43,9 +58,7 @@ For lab one, we followed the following procedures:
 5. Computer
 
 # Test Procedures
-This section deals with the method for obtaining your results. Make sure to be clear and concise such that a student next year can replicate the laboratory. How did you test the system to get your results.
-* To measure the equivalent resistance we placed the DMM in terminal X of R1 and terminal X on R3.
-* To measure the capacitance of the capacitor we used the DMM in mode X.
+
 
 
 # Test Results
