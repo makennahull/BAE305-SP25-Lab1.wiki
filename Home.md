@@ -4,7 +4,7 @@
 * Date Submitted: February 3rd, 2025
 
 # Summary
-The goal of this lab is to learn about the common instruments that will be used in this class. In this lab, we became familiar with the oscilloscope, multimeter, function generator, and a direct current power supply. We were also introduced to Github and learned how to operate this online control system. Finally, we created a repository in Github to store the lab reports. This report is stored in this repository as a wiki. We found that almost all resistors and capacitors fell within their tolerances, and that the instruments provided results that made sense and agreed with our expected values. 
+The goal of this lab is to learn about the common instruments that will be used in this class. In this lab, we became familiar with the oscilloscope, multimeter, function generator, and a direct current power supply. We were also introduced to Github and learned how to operate this online control system. Finally, we created a repository in Github to store the lab reports. This report is stored in this repository as a wiki. We found that almost all resistors and capacitors fell within their tolerances and that the instruments provided results that made sense and agreed with our expected values. 
 
 # Materials
 4 Resistors 
@@ -38,7 +38,7 @@ For lab one, we followed the following procedures:
 - We connected the DMM to the cables on the DCPS and measured voltage for 1.5V, 7.0V, and 12.0V on the DCPS.
 - We plugged the cord on the DCPS into the 3.3/5.0V spot and measured the voltage for each by flipping the switch on the back of the DCPS. 
 - We plugged the cord on the DCPS into the 12.0V spot and measured the voltage.
-7. We set up the Function Generator (FG) and the Oscilloscope (Oscope) and measured amplitude and frequency 4 different ways.
+7. We set up the Function Generator (FG) and the Oscilloscope (Oscope) and measured amplitude and frequency in 4 different ways.
 - We connected the leads of the FG to a 10kOhm resistor.
 - We set the FG to a 2kHz sine wave and set the amplitude to the maximum.
 - We connected the Oscope to the resistor and observed the signal.
@@ -124,6 +124,7 @@ ADD IMAGE HERE
 
 Not all capacitors are polarized. However, the polarity greatly affects the measurement you take for the electrolytic capacitor. It must be ensured that the orientation of the capacitor is accurate. If the terminals are not in their proper place, the capacitor will not work properly. 
 
+When measuring the voltage in the power supply using the DMM, the measured voltages are nearly identical to the expected voltages, as seen above in Table 3. This is because the DMM has a high internal resistance. This high resistance allows for an accurate reading of the voltage from the power supply, as it draws a minimal current when measuring the voltage.
 
 Did you make any design decisions that had an impact on the results? How did they impact the results? What do the results mean?
 Think about the lab exercises and make any interesting observation or analysis in this section too. Show that you learned something in this lab. 
