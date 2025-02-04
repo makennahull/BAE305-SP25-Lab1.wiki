@@ -4,7 +4,7 @@
 * Date Submitted: February 3rd, 2025
 
 # Summary
-The goal of this lab is to learn about the common instruments that will be used in this class. In this lab, we became familiar with the oscilloscope, multimeter, function generator, and a direct current power supply. We were also introduced to Github and learned how to operate this online control system. Finally, we created a repository in Github to store the lab reports. This report is stored in this repository as a wiki. We found that almost all resistors and capacitors fell within their tolerances and that the instruments provided results that made sense and agreed with our expected values. 
+The goal of this lab is to learn about the common instruments that will be used in this class. In this lab, we became familiar with the oscilloscope, multimeter, function generator, and direct current power supply. We were also introduced to Github and learned how to operate this online control system. Finally, we created a repository in Github to store the lab reports. This report is stored in this repository as a wiki. We found that almost all resistors and capacitors fell within their tolerances and that the instruments provided results that made sense and agreed with our expected values. 
 
 # Materials
 4 Resistors 
@@ -67,7 +67,7 @@ Additional details for executing the assembly procedures are shown below. Number
 - We changed the voltage using the voltage knob.
 - We clipped the leads on the DCPS to the leads on the Fluke DMM.
 
-7. We set up the Function Generator (FG) and the Oscilloscope (Oscope) and measured amplitude and frequency 4 different ways.
+7. We set up the Function Generator (FG) and the Oscilloscope (Oscope) and measured amplitude and frequency in 4 different ways.
 - We placed a 10kOhm resistor in a breadboard.
 - We clipped the leads of the FG to either side of the resistor.
 - We connected the Oscope to the resistor by clipping the clamp to one side and connecting the hook to the other side of the resistor.
@@ -121,7 +121,14 @@ The results obtained for step 1.1 of this lab are shown in the table below.
 |"Counting squares"|10|50|
 |Moveable cursors on oscilloscope|10|48.4|
 |Measurement features on oscilloscope|9.6|48.35|
-|Fluke DMM|||
+
+**Table 5: Root Mean Square (RMS) of 2kHz Sine Wave using 4 methods** 
+|Method| RMS(V)| 
+|----------|----------| 
+|"Counting squares"| 7.07| 
+|Moveable cursors on oscilloscope| 7.07| 
+|Measurement features on oscilloscope| 6.79|
+|Fluke DMM| 7.08|
 
 # Discussion
 
