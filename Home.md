@@ -89,9 +89,6 @@ Additional details for executing the assembly procedures are shown below. Number
     amplitude.
      - We returned to the main screen and recorded the displayed frequency and amplitude 
      values.
-- Fluke DMM
-     - 
-     - 
 
 
 
