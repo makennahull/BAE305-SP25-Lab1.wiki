@@ -56,8 +56,8 @@ For lab one, we followed the following procedures:
 3. Function Generator
 4. Power Supply
 5. Computer
+6. 10kOhm resistor
 
-# Test Procedures
 # Test Procedures
 Additional details for executing the assembly procedures are shown below. Numbering corresponds to the assembly procedures.
 
