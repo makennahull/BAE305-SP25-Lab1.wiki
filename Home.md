@@ -180,11 +180,11 @@ When measuring the voltage in the power supply using the DMM, the measured volta
 
 During this lab, we used four methods to measure the amplitude and frequency of a 2kHz sine wave of maximum amplitude, as reported in Table 4 above. The instruments measured the amplitude and frequency with minimal discrepancies. These differences are due to the fact that some methods have a higher level of accuracy than others. For example, counting squares will be less accurate than using the measurement feature of the oscilloscope. When looking at Table 5, you will see that the amplitudes of the first three methods were converted to root mean square (RMS) to be compared with the fourth method. This table also helps to show that the instruments agree with each other. 
 
-
-Did you make any design decisions that had an impact on the results? How did they impact the results? What do the results mean? Think about the lab exercises and make any interesting observation or analysis in this section too. Show that you learned something in this lab. (LEAH IF YOU WANNA ANSWER THIS ?/think we need it that would be swag)
-
+The results of this lab showed high similarity between measured and expected values. This means that we are well prepared to use the tested equipment correctly as we move forward this semester. Additionally, we are quicker and more efficient when using the equipment now that we have familiarized ourselves with it.
 
 # Conclusion
 Summarize what your aim was, what you did and what were the most important results. If you have any ideas or feedback about the lab you can propose them here 
+
+The aim of this lab was to familiarize ourselves with reading resistors and capacitors and using the Fluke DMM, DC Power Supply, Function Generator, and Oscilloscope. We did this by measuring various resistances and capacitances and using provided tables to determine their expected values, by measuring voltages on the DC Power Supply, and by investigating different ways to determine frequency and amplitude of a sine wave produced by the Function Generator using the Oscilloscope. The Fluke DMM was utilized extensively to make these measurements. The most significant results of this lab were that our instruments agreed with each other and the expected values. We only had one capacitance value that fell outside of tolerance. This shows that we can properly use the equipment and are prepared to move forward in this lab.
 
 In summary, we measured the resistance using the DMM we found that all of the resistors fell within the tolerance. We measured the capacitance using the DMM and found that all but one of the capacitors fell within tolerance. The error was acceptable/ too large. I think the resistance and capacitance measurements were long and repetitive, a better use of this time would have been to use the mathematical options of the oscilloscope.
