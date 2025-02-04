@@ -118,6 +118,8 @@ The results obtained for step 1.1 of this lab are shown in the table below.
 |3.3| 3.43| 
 |5.0| 5.23|
 
+4. The results obtained for step 4 of this lab are shown in Table 4 and Table 5 below.
+
 **Table 4: Amplitudes and Frequencies of 2kHz Sine Wave** 
 |Method|Amplitude (V)|Frquency (ms)|
 |----------|----------|----------|  
